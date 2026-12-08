@@ -24,7 +24,7 @@ Design) to Hybrid.
 
 
 
-3. Base plate:
+### 3. Base plate:
 
    ● Select the Top plane and begin a new sketch.
     
@@ -54,7 +54,7 @@ part has the same thickness.
 
 
 
-4. Gear: 
+### 4. Gear: 
 
 ● Begin a new sketch on the Top plane and draw a circle at the centre
 point.
@@ -76,7 +76,7 @@ radius: 0.1 mm, Centre hole diameter: 3 mm
 
 
 
-5. Gear arm:
+### 5. Gear arm:
 
 ● Begin a sketch on the Top plane.
 
@@ -92,7 +92,7 @@ two hole centres should be 31 mm.
 
 
 
-6. Connecting link:
+### 6. Connecting link:
 
 ● Begin a sketch on the Top plane.
 
@@ -110,7 +110,7 @@ two hole centres should be 31 mm.
 
 
 
-7. Clamp (gripping finger):
+### 7. Clamp (gripping finger):
 
 ● Begin a sketch on the Top plane.
 
@@ -128,7 +128,7 @@ mm.
 
 
 
-8. Assembly:
+### 8. Assembly:
 
 ● In the Browser panel, review each body.
 
